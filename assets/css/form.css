@@ -1,0 +1,460 @@
+/* ======================================================
+   MYDLANOVA - FORMULARZ
+====================================================== */
+
+#order-section{
+    margin:4rem auto;
+}
+
+#order-section .inner{
+    max-width:1100px;
+}
+
+#order-section header{
+    text-align:center;
+    margin-bottom:3rem;
+}
+
+#order-section header h2{
+    color:#444;
+    margin-bottom:.6rem;
+}
+
+#order-section header p{
+    color:#777;
+}
+
+/* ======================================================
+   FORMULARZ
+====================================================== */
+
+#orderForm{
+
+    background:#fff;
+
+    padding:40px;
+
+    border-radius:18px;
+
+    box-shadow:0 12px 35px rgba(0,0,0,.08);
+
+}
+
+/* ======================================================
+   KARTA BUKIETU
+====================================================== */
+
+.bouquet-card{
+
+    position:relative;
+
+    background:#fafafa;
+
+    border:1px solid #ececec;
+
+    border-radius:16px;
+
+    padding:30px;
+
+    margin-bottom:30px;
+
+    transition:.3s;
+
+}
+
+.bouquet-card:hover{
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.bouquet-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+.bouquetTitle{
+
+    margin:0;
+
+    color:#ef5b88;
+
+    font-size:1.3rem;
+
+}
+
+/* ======================================================
+   USUWANIE
+====================================================== */
+
+.removeBouquet{
+
+    background:transparent;
+
+    border:none;
+
+    color:#888;
+
+    font-size:10x;
+
+    cursor:pointer;
+
+    padding:4px;
+
+    transition:.25s;
+
+}
+
+.removeBouquet:hover{
+
+    color:#ef5b88;
+
+    transform:scale(1.2);
+
+}
+
+/* ======================================================
+   LABEL
+====================================================== */
+
+#orderForm label{
+
+    font-weight:600;
+
+    color:#444;
+
+}
+
+/* ======================================================
+   INPUTY
+====================================================== */
+
+#orderForm input[type=text],
+#orderForm input[type=email],
+#orderForm textarea,
+#orderForm select{
+
+    border-radius:10px;
+
+    border:1px solid #ddd;
+
+    transition:.25s;
+
+}
+
+#orderForm input:focus,
+#orderForm textarea:focus,
+#orderForm select:focus{
+
+    border-color:#ef5b88;
+
+    box-shadow:0 0 0 3px rgba(239,91,136,.18);
+
+}
+
+/* ======================================================
+   PRZYCISK
+====================================================== */
+
+#addBouquet{
+
+    border-radius:10px;
+
+    transition:.25s;
+
+}
+
+#addBouquet:hover{
+
+    transform:translateY(-2px);
+
+}
+
+/* ======================================================
+   STATUS
+====================================================== */
+
+#formStatus{
+
+    margin-top:25px;
+
+    text-align:center;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+}
+
+/* ======================================================
+   KOLORY
+====================================================== */
+
+.color-picker{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:12px;
+
+    margin-top:10px;
+
+}
+
+.colorOption{
+
+    cursor:pointer;
+
+}
+
+.colorOption input{
+
+    display:none;
+
+}
+
+.colorCircle{
+
+    width:34px;
+
+    height:34px;
+
+    border-radius:50%;
+
+    border:3px solid transparent;
+
+    display:block;
+
+    transition:.25s;
+
+}
+
+.colorCircle:hover{
+
+    transform:scale(1.12);
+
+}
+
+/* kolory */
+
+.white{
+
+    background:#ffffff;
+
+    border:1px solid #bbb;
+
+}
+
+.red{
+
+    background:#d62828;
+
+}
+
+.pink{
+
+    background:#ff69b4;
+
+}
+
+.yellow{
+
+    background:#ffd60a;
+
+}
+
+.green{
+
+    background:#2dc653;
+
+}
+
+.blue{
+
+    background:#2196f3;
+
+}
+
+.purple{
+
+    background:#8e44ad;
+
+}
+
+.orange{
+
+    background:#ff8c42;
+
+}
+
+/* zaznaczenie */
+
+.colorOption input:checked + .colorCircle{
+
+    transform:scale(1.2);
+
+    border:3px solid #222;
+
+    box-shadow:0 0 10px rgba(0,0,0,.25);
+
+}
+
+/* ======================================================
+   TOPPER
+====================================================== */
+
+.topper{
+
+    margin-top:25px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.topperDescription{
+
+    display:none;
+
+    margin-top:20px;
+
+    animation:fadeIn .3s;
+
+}
+
+/* ======================================================
+   SUWAK
+====================================================== */
+
+.switch{
+
+    position:relative;
+
+    display:inline-block;
+
+    width:58px;
+
+    height:30px;
+
+}
+
+.switch input{
+
+    display:none;
+
+}
+
+.slider{
+
+    position:absolute;
+
+    inset:0;
+
+    background:#ccc;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.slider:before{
+
+    position:absolute;
+
+    content:"";
+
+    width:24px;
+
+    height:24px;
+
+    left:3px;
+
+    bottom:3px;
+
+    background:white;
+
+    border-radius:50%;
+
+    transition:.3s;
+
+}
+
+.switch input:checked + .slider{
+
+    background:#2dc653;
+
+}
+
+.switch input:checked + .slider:before{
+
+    transform:translateX(28px);
+
+}
+
+/* ======================================================
+   ANIMACJE
+====================================================== */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-8px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ======================================================
+   RESPONSYWNOŚĆ
+====================================================== */
+
+@media screen and (max-width:736px){
+
+    #orderForm{
+
+        padding:25px;
+
+    }
+
+    .bouquet-header{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:15px;
+
+    }
+
+    .color-picker{
+
+        justify-content:center;
+
+    }
+
+}
